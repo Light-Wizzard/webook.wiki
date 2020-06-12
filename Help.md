@@ -4,6 +4,7 @@ WeBookServer Help https://github.com/Light-Wizzard/WeBookServer/wiki/Help
 
 WeBookClient Help https://github.com/Light-Wizzard/WeBookClient/wiki/Help
 
+## Help
 
 Help, I need somebody, Help, and not just anybody, Help me if can...
 
