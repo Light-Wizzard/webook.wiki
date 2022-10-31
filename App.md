@@ -2,6 +2,6 @@
 
 The App is like many others, it does stuff using a GUI, and is a 2D or 2 Dimensional App. 
 
-I do not want to say an App is boring, but it is, and why I am also working on the Game.
+I do not want to say an App is boring, but it is, and why I am also working on the [Game](https://github.com/Light-Wizzard/WeBook/wiki/Game).
 
 ### End of Page
