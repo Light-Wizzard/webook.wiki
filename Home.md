@@ -9,7 +9,7 @@ so the Wiki is designed to talk about things in more detail.
 
 ## Table of Content
 
-* [App]()
-* [Game]()
+* [App](https://github.com/Light-Wizzard/WeBook/wiki/App)
+* [Game](https://github.com/Light-Wizzard/WeBook/wiki/Game)
 
 ### End of Page
