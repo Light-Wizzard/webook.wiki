@@ -96,6 +96,8 @@ Every OS and Device will look as Native as .Net allows, but the users will have 
 
 The GUI for the actual Word Process will differ, but under the hood, I have to write this in C++ so it works in Unreal Engine and Unity Game Engines, and that is my goal, to make this work in both.
 
+# Code
 
+The Code will be in VS Dot Net MAUI XML, C#, C++, and other formats, and I will use the GitHub feature in VS to publish it, so it is guaranteed to have been working when I published it.
 
 ### End of Page
