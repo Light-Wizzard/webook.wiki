@@ -32,3 +32,5 @@ Tizen is a Linux-based mobile operating system backed by the Linux Foundation, m
 [https://www.tizen.org/](https://www.tizen.org/)
 
 ### End of Page
+
+[Home](https://github.com/Light-Wizzard/WeBook/wiki)
