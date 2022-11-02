@@ -8,7 +8,11 @@ The App is what gets it done, the Game uses the App to get it done, so you need 
 
 ## MAUI
 
+.NET Multi-platform App UI (.NET MAUI) lets you build native apps using a .NET cross-platform UI toolkit that targets the mobile and desktop form factors on Android, iOS, macOS, Windows, and Tizen.
+
 MAUI is a Mulitple-Platform UI, by Microsoft, and part of Visual Studios 2022, and I will be using it, hoping that support for Linux will come sooner than later.
+
+[https://learn.microsoft.com/en-us/dotnet/maui/](https://learn.microsoft.com/en-us/dotnet/maui/)
 
 ## Blazor
 
